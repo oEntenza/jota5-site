@@ -1,0 +1,14 @@
+# sistema
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# arquivos locais
+_og/
+*.zip
+ferramentas/
+
+# fora do repositório: fonte com licença paga, fotos de pessoas reais e logos de clientes
+assets/fonts/
+assets/depoimentos/
+assets/marcas/
